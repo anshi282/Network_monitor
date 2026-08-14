@@ -1,4 +1,13 @@
 venv/
 __pycache__/
 *.pyc
+*.pyo
+
+# Database
 data/*.db
+
+# Generated exports
+netwatch_export_*.csv
+
+# Notifications config contains sensitive API keys — do NOT commit
+config/notifications.json
